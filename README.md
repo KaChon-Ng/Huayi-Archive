@@ -8,6 +8,8 @@
 ![Typesetting](https://img.shields.io/badge/Typesetting-LaTeX-008080)
 ![Language](https://img.shields.io/badge/Language-中文-lightgrey)
 
+**[在线阅读](https://kachon-ng.github.io/Huayi-Archive/)** · [原文](https://kachon-ng.github.io/Huayi-Archive/original-01.html) · [简体译本](https://kachon-ng.github.io/Huayi-Archive/translation-01.html) · [原译对照](https://kachon-ng.github.io/Huayi-Archive/parallel-01.html)
+
 <a href="assets/cover.png"><img align="right" src="assets/cover.png" width="29%" alt="《華夷變態》封面，林恕、林信篤 編"></a>
 
 > 爾來三十年所，福、漳商舩來往長崎，所傳說有達江府者。其中聞於公，件々讀進之，和解之，吾家無不與之。其草案留在反古堆，恐其亡失，故敘其次第，錄爲冊子，號《華夷變態》。

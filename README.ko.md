@@ -8,6 +8,8 @@
 ![Typesetting](https://img.shields.io/badge/Typesetting-LaTeX-008080)
 ![Language](https://img.shields.io/badge/Language-中文-lightgrey)
 
+**[온라인으로 읽기](https://kachon-ng.github.io/Huayi-Archive/)** · [원문](https://kachon-ng.github.io/Huayi-Archive/original-01.html) · [중국어 간체자 번역본](https://kachon-ng.github.io/Huayi-Archive/translation-01.html) · [원문과 번역 대조](https://kachon-ng.github.io/Huayi-Archive/parallel-01.html)
+
 <a href="assets/cover.png"><img align="right" src="assets/cover.png" width="29%" alt="하야시 가호와 하야시 호코가 편찬한 『화이변태』 표지"></a>
 
 > 爾來三十年所，福、漳商舩來往長崎，所傳說有達江府者。其中聞於公，件々讀進之，和解之，吾家無不與之。其草案留在反古堆，恐其亡失，故敘其次第，錄爲冊子，號《華夷變態》。
