@@ -1,6 +1,8 @@
 # 華夷変態/华夷变态 林恕、林信篤 編
 ### A digital edition archive of Kai-hentai
 
+**简体中文** · [繁體中文](README.zh-TW.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+
 [![License](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![Volumes](https://img.shields.io/badge/Volumes-35-darkred)
 ![Typesetting](https://img.shields.io/badge/Typesetting-LaTeX-008080)
